@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 6 – Vẽ hình</title>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <h1>Vẽ hình bằng dấu *</h1>
+    <p>
+        <label for="shape">Hình:</label>
+        <select id="shape">
+            <option value="rectangle">Hình chữ nhật đặc</option>
+            <option value="triangle">Tam giác vuông</option>
+            <option value="pyramid">Kim tự tháp</option>
+            <option value="hollow">Hình chữ nhật rỗng</option>
+        </select>
+    </p>
+    <p>
+        <label for="rows">Số dòng:</label>
+        <input type="number" id="rows" min="1" max="20">
+        <label for="cols">Số cột (chỉ cho hình chữ nhật):</label>
+        <input type="number" id="cols" min="1" max="20">
+    </p>
+    <button type="button" id="btn-draw">Vẽ</button>
+    <pre id="result"></pre>
+</body>
+
+</html>
